@@ -1,0 +1,7 @@
+{
+  "data_source": "Real market data: data/spy.csv",
+  "days": 500,
+  "lookback": 20,
+  "momentum": { "cagr": 0.113055, "sharpe": 1.148385, "max_drawdown": 0.063414 },
+  "buy_and_hold": { "cagr": 0.186925, "sharpe": 1.094618, "max_drawdown": 0.187553 }
+}
